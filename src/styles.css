@@ -1,0 +1,57 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#bdcfd6;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    position: relative;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+.card img{
+    width: 350px;
+    height: 200px;
+   
+    margin-top: 10px;
+    border-radius: 5px;
+
+
+
+}
+
+.delete{
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    color: red;
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.pagination{
+    text-align: center;
+    margin:20px;
+}
+
+.pagination button{
+    margin: 5px;
+    padding: 8px 12px;
+}
+
+.active{
+    background: black;
+    color: white;
+}
